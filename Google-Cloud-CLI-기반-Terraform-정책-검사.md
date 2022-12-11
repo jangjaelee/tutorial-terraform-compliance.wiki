@@ -1,5 +1,3 @@
-# Google Cloud CLI 기반 Terraform 정책 검사
-
 ---
 
 2022.012. 이장재    📧 cine0831@gmail.com     📂 [https://github.com/jangjaelee](https://github.com/jangjaelee)    📒 [http://www.awx.kr](http://www.awx.kr)
