@@ -6,8 +6,6 @@
 
 ---
 
----
-
 ![Untitled](Google%20Cloud%20CLI%20%E1%84%80%E1%85%B5%E1%84%87%E1%85%A1%E1%86%AB%20Terraform%20%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%8E%E1%85%A2%E1%86%A8%20%E1%84%80%E1%85%A5%E1%86%B7%E1%84%89%E1%85%A1%20cec7e11791c34ab3bb8bec423c03a86a/Untitled.png)
 
 ## Overview
