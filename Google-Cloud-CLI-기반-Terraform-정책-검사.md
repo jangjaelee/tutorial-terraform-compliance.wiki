@@ -6,7 +6,7 @@
 
 ---
 
-![Untitled](https://raw.githubusercontent.com/jangjaelee/tutorial-terraform-compliance/main/img/Untitled.png)
+![gcloud-terraform-vet](https://raw.githubusercontent.com/jangjaelee/tutorial-terraform-compliance/main/img/Untitled.png)
 
 ## Overview
 
