@@ -7,8 +7,6 @@ Welcome to the tutorial-terraform-compliance wiki!
 
 ---
 
----
-
 ![Terraform-Compliance.png](https://raw.githubusercontent.com/jangjaelee/tutorial-terraform-compliance/main/Terraform-Compliance.png)
 
 ## What is Terraform Compliance?
